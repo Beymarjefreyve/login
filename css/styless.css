@@ -1,0 +1,20 @@
+.gradient-custom {
+background: #000000;
+background: -webkit-linear-gradient(to right, rgb(0, 0, 0), rgb(0, 0, 0));
+background: linear-gradient(to right, rgb(0, 0, 0), rgb(47, 48, 50))
+}
+
+#email{
+    background-color: #161414;
+    color: white;
+}
+
+#password{
+    background-color: #161414;
+    color: white;
+}
+
+.form-floating label {
+    color: white;
+    background-color: transparent;
+}
